@@ -172,7 +172,7 @@
           </p>
 
           <ul class="key-points">
-            <li><strong>Rules</strong>AI drafts one rule per clause and flags unclear ones; nothing is approved automatically.</li>
+            <li><strong>Rules</strong>AI drafts one rule per clause and flags unclear ones; a person approves every new or changed rule.</li>
             <li><strong>Decisions</strong>Plain code, with no AI, returns APPROVE, REFER or DECLINE with reason codes.</li>
             <li><strong>Policy questions</strong>Answers come only from cited policy clauses, or it declines to answer.</li>
             <li><strong>Connections</strong>A decision API and two read-only tools for AI assistants (Model Context Protocol). Both run locally and are not part of the hosted demo.</li>
@@ -233,7 +233,7 @@
 
                 <rect x="8" y="30" width="164" height="90" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
                 <text x="90" y="62" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="12" font-weight="600">1. Policy intake</text>
-                <text x="90" y="82" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">Structured .txt upload</text>
+                <text x="90" y="82" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">Text policy upload (.txt)</text>
                 <text x="90" y="98" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">Clause splitting</text>
 
                 <rect x="192" y="30" width="164" height="90" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
@@ -265,11 +265,10 @@
             <ul class="bullet-list">
                 <li>Splits a policy into clauses and proposes one rule per clause, validated against a strict schema.</li>
                 <li>Detects what changed when a new policy version is uploaded, and calls the model only for changed or new clauses.</li>
-                <li>Requires a named reviewer to approve or reject; nothing is pre-approved on a first review.</li>
+                <li>Requires a named reviewer to approve or reject every new or changed rule.</li>
                 <li>Keeps an append-only history of reviews, reviewers and activations.</li>
                 <li>Applies active rules to uploaded applications and returns a decision with reason codes. Missing data refers to a person instead of guessing.</li>
                 <li>Answers policy questions using embedding retrieval, grounded in the retrieved clauses with citations, and refuses when evidence is weak.</li>
-                <li>Tracks token usage and cost per call type.</li>
               </ul>
             <div class="project-details-grid">
               <div class="detail-block">
