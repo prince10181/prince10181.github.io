@@ -26,7 +26,7 @@ Keep private / never publish: compensation, notice period, company shortlist, cu
 Avoid wording: AI Expert, ML Engineer, Data Scientist, Credit Risk Model Developer, Production AI Architect, Python Expert.
 
 ## Needs from Prince
-- Resume: assets/Prince_Garg_Resume.pdf is published (Prince confirmed client names and phone number are fine). It still says "Lead Solution Engineer" while the site says "Lead Engineer, Solution Engineering": align the PDF next time you export it.
-- Title is confirmed as "Lead Engineer, Solution Engineering" (site updated). The uploaded resume PDF still says "Lead Solution Engineer".
+- Resume: assets/Prince_Garg_Resume.pdf replaced on 2026-12-23 with the client-free public version (source: ~/Desktop/Resume/Portfolio_public/). The earlier PDF, which named clients, remains in git history (commit cbefb4d); history has not been rewritten (Prince to decide).
+- The public PDF lists a phone number and preferred locations; the web page itself must not.
 - No-passcode "sample mode" URL for the demo (currently passcode-gated; visitors must email for it).
 - Decision on making the RuleLoom repo public (needs key rotation + README first). Until then no source link.
