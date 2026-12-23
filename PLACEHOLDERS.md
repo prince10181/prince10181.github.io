@@ -4,29 +4,26 @@ Every `[BRACKET]` value that must be replaced. Search the repo for `[` to find l
 
 | Placeholder | Where used | What to provide | Status |
 |---|---|---|---|
-| `[JOB_TITLE]` | Hero, experience | Exact HR designation | filled: Lead Solution Engineer (resume says "Lead Engineer, Solution Engineering" — confirm wording) |
+| `[JOB_TITLE]` | Hero, experience | Exact HR designation | filled: Lead Engineer, Solution Engineering |
 | `[LINKEDIN_URL]` | Hero, contact | Full LinkedIn profile URL | filled |
-| `[GITHUB_URL]` | Hero, contact | GitHub profile URL (likely github.com/prince10181 — confirm) | filled |
+| `[GITHUB_URL]` | Hero, contact | GitHub profile URL | removed from the page 2026-12-23 (profile shows only old student projects) |
 | `[EMAIL]` | Contact | Public email you're happy to share | filled |
 | `[STREAMLIT_APP_URL]` | Featured project | Live Streamlit app URL | filled |
 | `[PROJECT_REPO_URL]` | Featured project | Public repo URL, or remove the button | n/a: repo is private, button removed |
-| `[RESUME_PDF]` | Nav, hero | assets/Prince_Garg_Resume.pdf (no private phone/address) | open: file not yet created; site shows "Resume: coming soon" until assets/Prince_Garg_Resume.pdf is added (no phone number) |
-| `[SCREENSHOTS]` | Case study | Screenshots of the app (no real customer data) | filled (3 screens in assets/screens) |
+| `[RESUME_PDF]` | Nav, hero | assets/Prince_Garg_Resume.pdf (no private phone/address) | filled: client-free public PDF (2026-12-23) |
+| `[SCREENSHOTS]` | Case study | Screenshots of the app (no real customer data) | filled (Start and Decide, sample mode, retaken 2026-12-23) |
 | `[SITE_URL]` | Open Graph, canonical | Final Pages URL | filled: https://prince10181.github.io/ |
-| `[LOCATIONS]` | Contact (optional) | Gurugram/NCR, Bengaluru, etc. | open |
+| `[LOCATIONS]` | Contact | n/a | not shown (user is employed; no location on the page) |
 
 ## Facts to confirm before they appear on the site
-Scorecard count now stated as "contributed to approximately 15–20" (from resume). Still confirm: BNPL/insurance/banking depth, Java/SQL/Tableau depth,
-workshop leadership vs participation, project ownership, exact internship→full-time dates.
+All figures on the page (10+ go-lives, 15+ clients, 7+ countries, 4 AI-agent projects, 20+ scorecards, 500+ field mappings, 59 of 60) were supplied by Prince on 2026-12-23 and match the public resume.
 
-## Career positioning (agreed 2026-11-25)
-Primary headline: AI-Enabled BFSI Solutions Consultant | Decision Intelligence | Lending Technology.
-Secondary tracks (not headlined): Decisioning & Business Rules Consultant; Banking Technology / Lead Solutions Analyst; AI Solutions Architect; AI Presales (lowest priority, user does not want to be seen as presales-only).
+## Career positioning (updated 2026-12-23)
+Primary: Solution Consultant | SaaS Implementation · Integrations · AI-Agent Delivery, with lending and decisioning as depth. Earlier headlines are superseded.
 Keep private / never publish: compensation, notice period, company shortlist, current location, application history.
 Avoid wording: AI Expert, ML Engineer, Data Scientist, Credit Risk Model Developer, Production AI Architect, Python Expert.
 
 ## Needs from Prince
 - Resume: assets/Prince_Garg_Resume.pdf replaced on 2026-12-23 with the client-free public version (source: ~/Desktop/Resume/Portfolio_public/). The earlier PDF, which named clients, remains in git history (commit cbefb4d); history has not been rewritten (Prince to decide).
 - The public PDF lists a phone number and preferred locations; the web page itself must not.
-- No-passcode "sample mode" URL for the demo (currently passcode-gated; visitors must email for it).
 - Decision on making the RuleLoom repo public (needs key rotation + README first). Until then no source link.
